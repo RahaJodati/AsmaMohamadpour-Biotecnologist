@@ -1,0 +1,1 @@
+Upload index.html to the repository root, replacing the old index.html. All images are embedded. Empty sections are marked by class="empty"; replace those divs with bilingual content using data-fa and data-en. Remove old hair transplant assets from the public repository. Confirm consent for public contact details and portrait. Fonts use Google Fonts with local fallbacks.
